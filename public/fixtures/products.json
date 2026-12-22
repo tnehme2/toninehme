@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "title": "Canvas Travel Backpack",
+    "price": 49.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "men's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.5,
+      "count": 15
+    }
+  },
+  {
+    "id": 2,
+    "title": "Cotton Crewneck T-Shirt",
+    "price": 18.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "men's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.7,
+      "count": 32
+    }
+  },
+  {
+    "id": 3,
+    "title": "Lightweight Outdoor Jacket",
+    "price": 54.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "men's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.9,
+      "count": 49
+    }
+  },
+  {
+    "id": 4,
+    "title": "Classic Plaid Shirt",
+    "price": 31.5,
+    "description": "Synthetic product for offline practice.",
+    "category": "men's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.1,
+      "count": 66
+    }
+  },
+  {
+    "id": 5,
+    "title": "Straight-Fit Chinos",
+    "price": 39.0,
+    "description": "Synthetic product for offline practice.",
+    "category": "men's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.3,
+      "count": 83
+    }
+  },
+  {
+    "id": 6,
+    "title": "Silver Pendant Necklace",
+    "price": 24.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "jewelery",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.5,
+      "count": 100
+    }
+  },
+  {
+    "id": 7,
+    "title": "Gold-Tone Bracelet",
+    "price": 34.5,
+    "description": "Synthetic product for offline practice.",
+    "category": "jewelery",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.7,
+      "count": 117
+    }
+  },
+  {
+    "id": 8,
+    "title": "Minimalist Ring",
+    "price": 18.75,
+    "description": "Synthetic product for offline practice.",
+    "category": "jewelery",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.9,
+      "count": 134
+    }
+  },
+  {
+    "id": 9,
+    "title": "Pearl Stud Earrings",
+    "price": 26.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "jewelery",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.5,
+      "count": 151
+    }
+  },
+  {
+    "id": 10,
+    "title": "Layered Necklace",
+    "price": 42.0,
+    "description": "Synthetic product for offline practice.",
+    "category": "jewelery",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.7,
+      "count": 168
+    }
+  },
+  {
+    "id": 11,
+    "title": "Portable Solid State Drive",
+    "price": 89.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "electronics",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.9,
+      "count": 185
+    }
+  },
+  {
+    "id": 12,
+    "title": "Wireless Mouse",
+    "price": 29.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "electronics",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.1,
+      "count": 202
+    }
+  },
+  {
+    "id": 13,
+    "title": "Compact Keyboard",
+    "price": 49.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "electronics",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.3,
+      "count": 219
+    }
+  },
+  {
+    "id": 14,
+    "title": "Travel Power Bank",
+    "price": 35.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "electronics",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.5,
+      "count": 16
+    }
+  },
+  {
+    "id": 15,
+    "title": "USB-C Monitor",
+    "price": 189.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "electronics",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.7,
+      "count": 33
+    }
+  },
+  {
+    "id": 16,
+    "title": "Quilted Winter Jacket",
+    "price": 69.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "women's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.9,
+      "count": 50
+    }
+  },
+  {
+    "id": 17,
+    "title": "Relaxed-Fit Blouse",
+    "price": 28.5,
+    "description": "Synthetic product for offline practice.",
+    "category": "women's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.5,
+      "count": 67
+    }
+  },
+  {
+    "id": 18,
+    "title": "Everyday Cardigan",
+    "price": 39.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "women's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.7,
+      "count": 84
+    }
+  },
+  {
+    "id": 19,
+    "title": "Linen Blend Dress",
+    "price": 44.99,
+    "description": "Synthetic product for offline practice.",
+    "category": "women's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 3.9,
+      "count": 101
+    }
+  },
+  {
+    "id": 20,
+    "title": "Lightweight Raincoat",
+    "price": 58.0,
+    "description": "Synthetic product for offline practice.",
+    "category": "women's clothing",
+    "image": "/fixtures/placeholder.png",
+    "rating": {
+      "rate": 4.1,
+      "count": 118
+    }
+  }
+]
